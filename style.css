@@ -483,3 +483,37 @@ tbody tr:hover{
     background:#16a34a;
 
 }
+
+
+footer{
+
+    margin-top:40px;
+
+    background:#1e293b;
+
+    color:white;
+
+    padding:15px;
+
+    text-align:center;
+
+    border-radius:10px;
+
+}
+
+
+footer p{
+
+    font-size:14px;
+
+}
+
+
+
+/* Dark Mode Footer */
+
+.dark footer{
+
+    background:#020617;
+
+}
