@@ -1,0 +1,485 @@
+/* =========================
+   BASIC RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body{
+
+    background:#f4f6f9;
+    color:#333;
+
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+
+.container{
+
+    display:flex;
+    min-height:100vh;
+
+}
+
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+
+.sidebar{
+
+    width:240px;
+    background:#1e293b;
+    color:white;
+    padding:25px;
+
+}
+
+
+.sidebar h2{
+
+    text-align:center;
+    font-size:30px;
+    margin-bottom:40px;
+
+}
+
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+
+.sidebar ul li{
+
+    margin:20px 0;
+
+}
+
+
+.sidebar ul li a{
+
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+    display:flex;
+    gap:12px;
+    align-items:center;
+    padding:12px;
+    border-radius:8px;
+
+}
+
+
+.sidebar ul li a:hover{
+
+    background:#334155;
+
+}
+
+
+
+/* =========================
+   MAIN SECTION
+========================= */
+
+
+.main{
+
+    flex:1;
+    padding:30px;
+
+}
+
+
+.top{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+
+.top h1{
+
+    font-size:28px;
+
+}
+
+
+#themeBtn{
+
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:18px;
+
+}
+
+
+
+/* DATE TIME */
+
+
+#dateTime{
+
+    margin:15px 0;
+    color:#666;
+
+}
+
+
+
+/* =========================
+   DASHBOARD CARDS
+========================= */
+
+
+.cards{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:25px;
+
+}
+
+
+.card{
+
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+.card i{
+
+    font-size:35px;
+    color:#2563eb;
+    margin-bottom:15px;
+
+}
+
+
+.card h2{
+
+    font-size:30px;
+
+}
+
+
+.card p{
+
+    margin-top:10px;
+    color:#666;
+
+}
+
+/* =========================
+   ADD EMPLOYEE SECTION
+========================= */
+
+
+section{
+
+    margin-top:40px;
+
+}
+
+
+section h2{
+
+    margin-bottom:20px;
+    font-size:24px;
+
+}
+
+
+
+#employeeForm{
+
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+
+}
+
+
+#employeeForm input,
+#employeeForm select{
+
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:15px;
+
+}
+
+
+
+#employeeForm button{
+
+    grid-column:span 2;
+
+    padding:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+
+#employeeForm button:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+
+/* =========================
+   TABLE DESIGN
+========================= */
+
+
+table{
+
+    width:100%;
+
+    background:white;
+
+    border-collapse:collapse;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+
+thead{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+
+
+th,td{
+
+    padding:15px;
+
+    text-align:center;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+
+
+tbody tr:hover{
+
+    background:#f1f5f9;
+
+}
+
+
+
+.deleteBtn{
+
+    background:#ef4444;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 12px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+}
+
+
+.deleteBtn:hover{
+
+    background:#dc2626;
+
+}
+
+
+
+/* =========================
+   DARK MODE
+========================= */
+
+
+.dark{
+
+    background:#0f172a;
+
+    color:white;
+
+}
+
+
+
+.dark .card,
+.dark #employeeForm,
+.dark table{
+
+    background:#1e293b;
+
+    color:white;
+
+}
+
+
+
+.dark input,
+.dark select{
+
+    background:#334155;
+
+    color:white;
+
+    border:1px solid #475569;
+
+}
+
+
+
+.dark #dateTime{
+
+    color:#cbd5e1;
+
+}
+
+
+
+.dark tbody tr:hover{
+
+    background:#334155;
+
+}
+
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+
+@media(max-width:900px){
+
+
+    .container{
+
+        flex-direction:column;
+
+    }
+
+
+    .sidebar{
+
+        width:100%;
+
+    }
+
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    #employeeForm{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    #employeeForm button{
+
+        grid-column:span 1;
+
+    }
+
+
+    table{
+
+        display:block;
+
+        overflow-x:auto;
+
+    }
+
+
+}
+
+.editBtn{
+
+    background:#22c55e;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 12px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    margin-right:5px;
+
+}
+
+
+.editBtn:hover{
+
+    background:#16a34a;
+
+}
